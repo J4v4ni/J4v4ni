@@ -1,20 +1,9 @@
-# 👋 Hey, I'm Martin Javan
-
-### AI Automations & Systems Engineer
+# 👋 Hey, Javan here
 
 
-# 💫 About Me
-
-One day I pressed buttons on a computer and it did what I wanted, and I realized I was a god.
-
-I'm an AI-first builder who combines artificial intelligence, automation, software, and design to create useful digital products and solve real-world problems.
+One day I made a computer do what I wanted, and I realized I was a god.
 
 I enjoy figuring out how things should work, connecting technologies, and turning ideas into working systems.
-
-
-- 🧠 **Building philosophy:** Learn on the job.
-- 💡 **Interests:** AI engineering, product development, systems design, and creative technology.
-- 🌍 **Based in:** Kenya.
 
 
 ---
