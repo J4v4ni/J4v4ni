@@ -54,15 +54,6 @@ These are technologies I use across my projects and AI-assisted development envi
 ![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
----
-
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.shion.dev/api?username=J4v4ni&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
-
-![](https://streak-stats.demolab.com/?user=J4v4ni&theme=dark&hide_border=true)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=J4v4ni&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
 ---
 
@@ -125,11 +116,6 @@ Technology isn't the only thing I spend my time on.
 - 🎧 **Music** — making Afrohouse and Afrotech.
 - 💪 **Fitness** — enthusiastically pursuing stronger versions of myself.
 
----
-
-# ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
 
@@ -141,10 +127,8 @@ Whether you're a developer, founder, entrepreneur, AI enthusiast, or just someon
 
 [![GitHub](https://img.shields.io/badge/GitHub-J4v4ni-181717?style=for-the-badge&logo=github)](https://github.com/J4v4ni)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Martin%20Javan-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/martin-javan)
-[![Instagram](https://img.shields.io/badge/Instagram-javan.runs.agents-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/javan.runs.agents)
+[![Instagram](https://img.shields.io/badge/Instagram-j4v4ni.code-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/j4v4ni.code)
 [![Email](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:javanindev1@gmail.com)
 
 ---
-
-<sub>Making computers do things. One system at a time.</sub>
 
