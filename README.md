@@ -98,13 +98,6 @@ A productivity system bringing together tasks, meetings, projects, and a Pomodor
 | Systems Engineering | Connecting technologies, services, and processes into useful systems. |
 | Creative Technology | Exploring the intersection of design, software, and artificial intelligence. |
 
-
----
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=J4v4ni&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
 ---
 
 # 🎤 Beyond the Terminal
